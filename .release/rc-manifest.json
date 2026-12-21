@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "rc": 1,
+  "branch": "rc/1.0.0-rc.1",
+  "baseMaster": "f42c49da95f0002cf76b1613081ea4f4f2742c52",
+  "tasks": [12],
+  "integration": [
+    { "task": 12, "commit": "831f35c3a454415f854c49527b70430ba2ae3d4b", "resultSha": "b8932fd1da7c1c58c4daa751a589df6d45aabbdd" }
+  ],
+  "repositories": {
+    "ControleOnline/ui-ead": "b8932fd1da7c1c58c4daa751a589df6d45aabbdd"
+  },
+  "frozen": true
+}
